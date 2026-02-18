@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Esra 👋
 
-<!--
-**esrakesken/esrakesken** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Data Analyst   
+📊 Passionate about Machine Learning and Data-Driven Solutions  
+🚀 Building real-world applications with Python  
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+- Python
+- Pandas
+- NumPy
+- Scikit-Learn
+- SQL
+- Streamlit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Projects
+- Teen Phone Addiction Prediction App
+- IT Academy Data Projects
+
+📫 Let's connect on LinkedIn!
