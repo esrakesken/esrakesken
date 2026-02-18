@@ -11,6 +11,7 @@
 - Scikit-Learn
 - SQL
 - Streamlit
+- Power BI
 
 ## 📂 Featured Projects
 - Teen Phone Addiction Prediction App
