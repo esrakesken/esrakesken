@@ -17,4 +17,4 @@
 - Teen Phone Addiction Prediction App
 - IT Academy Data Projects
 
-📫 Let's connect on LinkedIn!
+📫 Connect with me: [LinkedIn](www.linkedin.com/in/esrakesken)
